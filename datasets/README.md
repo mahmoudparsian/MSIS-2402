@@ -55,6 +55,12 @@ customers ──< orders >── stores
 line items). `───` means **one-to-one** (one payment and one shipment per order).
 Every foreign key in the data points to an existing row.
 
+**The money doesn't reconcile — on purpose.** The tables were generated one at
+a time, so an order's `payment_amount` is not the sum of its line items'
+`sales_amount`: all payments add up to **15,998,970**, all line items to
+**193,700,546**. Session 5 (slide 19, "Do Two Tables Agree?") and Session 9
+(slides, class discussion item 3) use this as a data-quality example. For revenue, use `order_items.sales_amount`.
+
 **In DuckDB**, query a file directly or load it as a table (path shown from the
 repository's root folder):
 

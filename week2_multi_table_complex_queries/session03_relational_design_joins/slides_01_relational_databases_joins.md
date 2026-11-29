@@ -145,7 +145,7 @@ This combines both tables: each order is paired with **its** customer.
 Three tables in `data/`. Load them from this deck's folder (`session03_relational_design_joins/`):
 
 ```sql
-CREATE OR REPLACE TABLE customers AS SELECT * FROM read_csv_auto('data/customers.csv');  -- 200 rows
+CREATE OR REPLACE TABLE customers AS SELECT * FROM read_csv_auto('data/customers.csv');  -- 995 rows
 CREATE OR REPLACE TABLE orders    AS SELECT * FROM read_csv_auto('data/orders.csv');     -- 800 rows
 CREATE OR REPLACE TABLE products  AS SELECT * FROM read_csv_auto('data/products.csv');   -- 100 rows
 ```
@@ -183,6 +183,8 @@ JOIN customers
 
 ---
 
+<style scoped>section { font-size: 21px; } pre, pre code, table { font-size: 16px; }</style>
+
 # Slide 13 — GROUP BY
 
 GROUP BY summarizes data.
@@ -199,12 +201,12 @@ ORDER BY customers DESC, country;
 
 | country | customers |
 |---|---:|
-| UK | 43 |
-| Germany | 42 |
-| Australia | 34 |
-| France | 28 |
-| USA | 27 |
-| Canada | 26 |
+| Germany | 197 |
+| Australia | 178 |
+| USA | 170 |
+| France | 160 |
+| UK | 157 |
+| Canada | 133 |
 
 ---
 
@@ -273,14 +275,14 @@ ORDER BY total_orders DESC, c.country;
 
 | country | total_orders |
 |---|---:|
-| UK | 40 |
-| Germany | 31 |
-| France | 23 |
-| Canada | 21 |
-| Australia | 20 |
-| USA | 14 |
+| Germany | 164 |
+| France | 139 |
+| USA | 138 |
+| Australia | 128 |
+| UK | 125 |
+| Canada | 98 |
 
-👉 These add up to **149**, but `orders` has **800** rows. Where did the others go? (Class Discussion, Q4.)
+👉 These add up to **792**, but `orders` has **800** rows. Where did the other 8 go? (Class Discussion, Q4.)
 
 ---
 
