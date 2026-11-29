@@ -38,13 +38,15 @@ diagrams · normalization · `INNER JOIN` and `LEFT JOIN`
 **Topics:** joining through the `order_items` junction table · insights from
 `LEFT JOIN` · `USING` · `FULL OUTER JOIN` for reconciling two lists · transaction analytics on the shared retail schema · subqueries
 (`IN`, `EXISTS`, correlated) · CTEs (`WITH`) · `UNION` / `INTERSECT` / `EXCEPT`
-· `NOT IN` with `NULL` and join fan-out
+· `NOT IN` with `NULL` and join fan-out · how the engine executes a `SELECT`
+(logical order, `EXPLAIN`, `EXPLAIN ANALYZE`)
 
 | File | What it is |
 |---|---|
 | [`slides_01_joins_transaction_analytics.md`](session04_multi_table_joins/slides_01_joins_transaction_analytics.md) | Slide deck — joins and transaction analytics |
 | [`slides_02_subqueries_ctes_set_ops.md`](session04_multi_table_joins/slides_02_subqueries_ctes_set_ops.md) | Slide deck — subqueries, CTEs and set operations (decomposing queries) |
 | [`notebook_01_transaction_analytics.py`](session04_multi_table_joins/notebook_01_transaction_analytics.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/notebook_01_transaction_analytics.html) | In-class notebook — transaction analytics |
+| [`notebook_02_how_sql_executes_select.py`](session04_multi_table_joins/notebook_02_how_sql_executes_select.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/notebook_02_how_sql_executes_select.html) | In-class notebook — how a SQL engine executes a `SELECT`: the logical order step by step, then `EXPLAIN` vs. `EXPLAIN ANALYZE` (builds its own small tables, no data files) |
 | [`class_discussion.py`](session04_multi_table_joins/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session04_multi_table_joins/data/oltp_database/) (copies of the course tables it uses) |
 | [`data/`](session04_multi_table_joins/data/) | `customers.csv`, `products.csv`, `sales.csv` — the small tables used in the joins slides. The notebook and class discussion use the shared database in [`datasets/oltp_database/`](../datasets/oltp_database/) instead |
 
@@ -71,7 +73,7 @@ from **its own folder**, because it reads its data by a relative path:
 | Session | Run (two commands) | Reads |
 |:---:|---|---|
 | 3 | `cd week2_multi_table_complex_queries/session03_relational_design_joins` then `marimo edit notebook_01_relational_joins.py` | `data/customers.csv`, `data/orders.csv`, `data/products.csv` |
-| 4 | `cd week2_multi_table_complex_queries/session04_multi_table_joins` then `marimo edit notebook_01_transaction_analytics.py` | `../../datasets/oltp_database/` (the shared database) |
+| 4 | `cd week2_multi_table_complex_queries/session04_multi_table_joins` then `marimo edit notebook_01_transaction_analytics.py` (or `notebook_02_how_sql_executes_select.py`) | `../../datasets/oltp_database/` (the shared database); `notebook_02_how_sql_executes_select.py` reads no files |
 
 ## Further Practice
 

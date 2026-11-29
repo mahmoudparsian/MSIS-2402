@@ -57,6 +57,8 @@ modifying data with `INSERT`, `UPDATE`, `DELETE` · cleaning text (`TRIM`, `LOWE
 | [`class_discussion.py`](session02_aggregation_kpis/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session02_aggregation_kpis/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab |
 | [`data/`](session02_aggregation_kpis/data/) | `sales_dataset.csv` (200 transactions — notebooks and class discussion) and `weather.csv` (used in the SQL-tour slides). The text-and-date slides and `notebook_01_aggregation_kpis.py` also read Session 1's dated sales, [`../session01_single_table_sql/data/sales.csv`](session01_single_table_sql/data/sales.csv) |
 
+**See also (Session 4):** the order SQL runs a query in, step by step with joins, plus `EXPLAIN` / `EXPLAIN ANALYZE`: [`notebook_02_how_sql_executes_select.py`](../week2_multi_table_complex_queries/session04_multi_table_joins/notebook_02_how_sql_executes_select.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/notebook_02_how_sql_executes_select.html)
+
 ---
 
 ## Labs
