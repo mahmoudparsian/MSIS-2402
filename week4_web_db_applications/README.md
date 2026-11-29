@@ -41,7 +41,7 @@ dialects · views · `information_schema`
 |---|---|
 | [`slides_01_client_server_mysql.md`](session07_client_server_mysql/slides_01_client_server_mysql.md) | Slide deck (Marp) |
 | [`demo_01_client_server_mysql.sql`](session07_client_server_mysql/demo_01_client_server_mysql.sql) | Live demo — run in two terminals (A and B) connected to the `isba_shop` database; the expected output is in the comments |
-| [`CLASS_DISCUSSION.md`](session07_client_server_mysql/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session07_client_server_mysql/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week4_web_db_applications/session07_client_server_mysql/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session07_client_server_mysql/data/oltp_database/) (copies of the course tables it uses) |
 
 **Running a MySQL demo:** open two terminals (A and B) and connect each to
 the course data with `mysql -u root isba_shop` (Windows:
@@ -60,7 +60,7 @@ URLs · HTTP requests, responses, and status codes · forms and `GET` vs.
 |---|---|
 | [`slides_01_web_app_architecture.md`](session08_web_app_architecture/slides_01_web_app_architecture.md) | Slide deck (Marp) |
 | [`demo_01_store_finder.py`](session08_web_app_architecture/demo_01_store_finder.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week4_web_db_applications/session08_web_app_architecture/demo_01_store_finder.html) | Live demo — a small "Store Finder" web app built with the Python standard library and DuckDB |
-| [`CLASS_DISCUSSION.md`](session08_web_app_architecture/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session08_web_app_architecture/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week4_web_db_applications/session08_web_app_architecture/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session08_web_app_architecture/data/oltp_database/) (copies of the course tables it uses) |
 
 **Running the web demo:** from the course repository folder (the one that
 contains `README.md` and `datasets/` — `MSIS-2402-main` if you downloaded the

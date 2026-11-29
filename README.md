@@ -190,7 +190,7 @@ below link to Session 1.
 |---|---|
 | `slides_NN_*.md` | Slide decks, in teaching order — e.g. [`slides_01_sql_basics.md`](week1_db_concepts_sql_fundamentals/session01_single_table_sql/slides_01_sql_basics.md) |
 | `notebook_NN_*.py` | In-class teaching notebooks (Marimo), in order — e.g. [`notebook_01_single_table_sql.py`](week1_db_concepts_sql_fundamentals/session01_single_table_sql/notebook_01_single_table_sql.py) |
-| `CLASS_DISCUSSION.md` | The session's class discussion — a short warm-up before the lab — e.g. [`CLASS_DISCUSSION.md`](week1_db_concepts_sql_fundamentals/session01_single_table_sql/CLASS_DISCUSSION.md) |
+| `class_discussion.py` | The session's class discussion (Marimo notebook) — a short warm-up before the lab — e.g. [`class_discussion.py`](week1_db_concepts_sql_fundamentals/session01_single_table_sql/class_discussion.py) |
 | [`data/`](week1_db_concepts_sql_fundamentals/session01_single_table_sql/data/) | Data used only by this session (most sessions read the shared [`datasets/`](datasets/README.md)) |
 
 > **Tip:** notebooks find their data by relative path — the session's own

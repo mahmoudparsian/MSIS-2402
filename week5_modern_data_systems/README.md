@@ -38,7 +38,7 @@ and lakehouses · NoSQL families · cloud databases
 |---|---|
 | [`slides_01_transactions_modern_data.md`](session09_transactions_modern_data/slides_01_transactions_modern_data.md) | Slide deck (Marp) |
 | [`demo_01_transactions_mysql.sql`](session09_transactions_modern_data/demo_01_transactions_mysql.sql) | Live demo — two terminals (A and B) connected to `isba_shop`: isolation, a consistent snapshot, and a checkout that fails halfway; the expected output is in the comments |
-| [`CLASS_DISCUSSION.md`](session09_transactions_modern_data/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session09_transactions_modern_data/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week5_modern_data_systems/session09_transactions_modern_data/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session09_transactions_modern_data/data/oltp_database/) (copies of the course tables it uses) |
 
 **Running a MySQL demo:** open two terminals (A and B) and connect each to
 the course data with `mysql -u root isba_shop` (Windows:
@@ -58,7 +58,7 @@ and recovery
 |---|---|
 | [`slides_01_performance_security_governance.md`](session10_performance_security_governance/slides_01_performance_security_governance.md) | Slide deck (Marp) |
 | [`demo_01_performance_security_mysql.sql`](session10_performance_security_governance/demo_01_performance_security_mysql.sql) | Live demo — an index on `shipments`, a least-privilege account for the web application (used from a second terminal), and a backup proven by restoring it; the expected output is in the comments |
-| [`CLASS_DISCUSSION.md`](session10_performance_security_governance/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session10_performance_security_governance/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week5_modern_data_systems/session10_performance_security_governance/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session10_performance_security_governance/data/oltp_database/) (copies of the course tables it uses) |
 
 > **Note:** run `demo_01_performance_security_mysql.sql` one statement at a
 > time, connected as in Session 9 — never as a single script.

@@ -33,8 +33,10 @@ labels (`CASE`) · a first look at `GROUP BY`
 | File | What it is |
 |---|---|
 | [`slides_01_sql_basics.md`](session01_single_table_sql/slides_01_sql_basics.md) | Slide deck — SQL foundations |
+| [`slides_02_handling_null_pitfalls.md`](session01_single_table_sql/slides_02_handling_null_pitfalls.md) | Slide deck — `NULL` pitfalls: three-valued logic and the traps it sets in filters, joins, aggregates and lists |
 | [`notebook_01_single_table_sql.py`](session01_single_table_sql/notebook_01_single_table_sql.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session01_single_table_sql/notebook_01_single_table_sql.html) | In-class notebook — SQL foundations with a single table |
-| [`CLASS_DISCUSSION.md`](session01_single_table_sql/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`notebook_02_handling_null_pitfalls.py`](session01_single_table_sql/notebook_02_handling_null_pitfalls.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session01_single_table_sql/notebook_02_handling_null_pitfalls.html) | In-class notebook — handling `NULL` pitfalls: each pitfall, then its null-safe fix |
+| [`class_discussion.py`](session01_single_table_sql/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session01_single_table_sql/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab |
 | [`data/`](session01_single_table_sql/data/) | `sales.csv` — 200 sales, used by the notebook and the class discussion |
 
 ## Session 2 — Aggregation and KPIs
@@ -52,7 +54,7 @@ modifying data with `INSERT`, `UPDATE`, `DELETE` · cleaning text (`TRIM`, `LOWE
 | [`slides_03_text_and_date_functions.md`](session02_aggregation_kpis/slides_03_text_and_date_functions.md) | Slide deck — text and date functions for analytics: clean text before grouping, group by year and month, days between dates, the last N days |
 | [`notebook_01_aggregation_kpis.py`](session02_aggregation_kpis/notebook_01_aggregation_kpis.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session02_aggregation_kpis/notebook_01_aggregation_kpis.html) | In-class notebook — aggregation and KPIs, then text and date functions (same examples as the slides) |
 | [`notebook_02_having_kpis.py`](session02_aggregation_kpis/notebook_02_having_kpis.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session02_aggregation_kpis/notebook_02_having_kpis.html) | In-class notebook — `WHERE` vs. `HAVING`, KPIs, and business thinking |
-| [`CLASS_DISCUSSION.md`](session02_aggregation_kpis/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session02_aggregation_kpis/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week1_db_concepts_sql_fundamentals/session02_aggregation_kpis/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab |
 | [`data/`](session02_aggregation_kpis/data/) | `sales_dataset.csv` (200 transactions — notebooks and class discussion) and `weather.csv` (used in the SQL-tour slides). The text-and-date slides and `notebook_01_aggregation_kpis.py` also read Session 1's dated sales, [`../session01_single_table_sql/data/sales.csv`](session01_single_table_sql/data/sales.csv) |
 
 ---

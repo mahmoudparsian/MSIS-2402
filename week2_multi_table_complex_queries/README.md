@@ -30,7 +30,7 @@ diagrams · normalization · `INNER JOIN` and `LEFT JOIN`
 | [`slides_01_relational_databases_joins.md`](session03_relational_design_joins/slides_01_relational_databases_joins.md) | Slide deck — relational databases and joins |
 | [`slides_02_er_diagrams.md`](session03_relational_design_joins/slides_02_er_diagrams.md) | Slide deck — ER diagrams |
 | [`notebook_01_relational_joins.py`](session03_relational_design_joins/notebook_01_relational_joins.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session03_relational_design_joins/notebook_01_relational_joins.html) | In-class notebook — relational databases and joins |
-| [`CLASS_DISCUSSION.md`](session03_relational_design_joins/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session03_relational_design_joins/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session03_relational_design_joins/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab |
 | [`data/`](session03_relational_design_joins/data/) | `customers.csv`, `orders.csv`, `products.csv` — a small 3-table dataset (200 / 800 / 100 rows), used by the notebook and the class discussion |
 
 ## Session 4 — Multi-Table Joins, Subqueries, CTEs and Set Operations
@@ -45,7 +45,7 @@ diagrams · normalization · `INNER JOIN` and `LEFT JOIN`
 | [`slides_01_joins_transaction_analytics.md`](session04_multi_table_joins/slides_01_joins_transaction_analytics.md) | Slide deck — joins and transaction analytics |
 | [`slides_02_subqueries_ctes_set_ops.md`](session04_multi_table_joins/slides_02_subqueries_ctes_set_ops.md) | Slide deck — subqueries, CTEs and set operations (decomposing queries) |
 | [`notebook_01_transaction_analytics.py`](session04_multi_table_joins/notebook_01_transaction_analytics.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/notebook_01_transaction_analytics.html) | In-class notebook — transaction analytics |
-| [`CLASS_DISCUSSION.md`](session04_multi_table_joins/CLASS_DISCUSSION.md) | Class discussion — warm-up before the lab |
+| [`class_discussion.py`](session04_multi_table_joins/class_discussion.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/week2_multi_table_complex_queries/session04_multi_table_joins/class_discussion.html) | Class discussion (Marimo notebook) — warm-up before the lab; reads its own [`data/oltp_database/`](session04_multi_table_joins/data/oltp_database/) (copies of the course tables it uses) |
 | [`data/`](session04_multi_table_joins/data/) | `customers.csv`, `products.csv`, `sales.csv` — the small tables used in the joins slides. The notebook and class discussion use the shared database in [`datasets/oltp_database/`](../datasets/oltp_database/) instead |
 
 ---
