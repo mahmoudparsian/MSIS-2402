@@ -215,6 +215,7 @@ All in [`course_information/`](course_information/):
 | [`ASSIGNMENTS_and_GRADING.md`](course_information/ASSIGNMENTS_and_GRADING.md) | Grading weights, how each session's lab works, attendance and late policies, Final Exam format |
 | [`DISCUSSIONS_README.md`](course_information/DISCUSSIONS_README.md) | How the class discussions work |
 | [`ACADEMIC_CONDUCT.md`](course_information/ACADEMIC_CONDUCT.md) | Academic integrity expectations |
+| [`EXAM_DEVICE_POLICY.md`](course_information/EXAM_DEVICE_POLICY.md) | Phones and devices during the Final Exam: put away, not visible (login only in the first 2 minutes) |
 | [`QUESTIONS_and_OFFICE_HOURS.md`](course_information/QUESTIONS_and_OFFICE_HOURS.md) | How to get help; office hours (days, times, room; the Zoom link is on Camino) |
 | [`LAB_FORMAT_ANNOUNCEMENT.md`](course_information/LAB_FORMAT_ANNOUNCEMENT.md) | **Announcement:** how the labs work — Lab A in class, Lab B by 11:59 pm the next day, 6 tasks each |
 | [`DOWNLOADING_COURSE_FILES.md`](course_information/DOWNLOADING_COURSE_FILES.md) | ZIP downloads — one per week, one per session's labs, no git needed |
