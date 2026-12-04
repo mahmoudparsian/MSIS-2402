@@ -2,7 +2,34 @@
 
 [← Course home](../README.md) · **Course information**
 
-## 📦 One ZIP File per Week and per Session's Labs — No Git Needed
+There are **three ways** to get the course files. Pick the one that suits you:
+
+| # | Route | Best for | Account needed? |
+|:-:|---|---|:-:|
+| 1 | [**GitHub in your web browser**](#1-github-in-your-web-browser) | Reading slides and notebooks online; grabbing a single file | No |
+| 2 | [**Download a ZIP file**](#2-download-a-zip-file--no-git-needed) | One week or one session's labs, ready to run | No |
+| 3 | [**GitHub Desktop**](#3-github-desktop--optional) | The whole course on your laptop, updated with one click | Yes (free) |
+
+Routes 2 and 3 give you the same files. Route 2 is all you need; route 3 is
+optional.
+
+## 1. GitHub in Your Web Browser
+
+Open the course repository:
+**<https://github.com/mahmoudparsian/MSIS-2402>**. No account, nothing to install.
+
+- **Read online:** click through the folders. GitHub shows slides (`.md`)
+  and `README.md` files as formatted pages, and PDFs in the browser.
+- **See a notebook run:** each week's `README.md` has a 👁️ **View** link per
+  notebook. It opens the notebook with all its results (read-only).
+- **Download one file:** open the file, then click the **Download raw
+  file** button (⤓) at the top right of the file view. A single notebook
+  usually also needs its data, so to *run* notebooks use route 2 or 3.
+- **Download everything once:** on the repository page, green **Code**
+  button → **Download ZIP**. You get the whole course (large, and no
+  automatic updates: download again to get new files).
+
+## 2. Download a ZIP File — No Git Needed
 
 You do **not** need git. Each week of the course, and each session's labs,
 is ready as **one ZIP file**. Click a link, unzip the file, and you have
@@ -10,7 +37,7 @@ everything for that week or that lab — **including the course data**
 (a week ZIP has `datasets/oltp_database/`; a lab ZIP has the session's own `data/` folder),
 so the notebooks run without anything else.
 
-## ⬇️ Weeks — Slides, Notebooks, Class Discussions
+### ⬇️ Weeks — Slides, Notebooks, Class Discussions
 
 | Week | Module | Download |
 |:---:|---|---|
@@ -20,7 +47,7 @@ so the notebooks run without anything else.
 | 4 | Introduction to Web Database Applications | [`week4_web_db_applications.zip`](https://github.com/mahmoudparsian/MSIS-2402/releases/download/weekly-zips/week4_web_db_applications.zip) |
 | 5 | Modern Data Systems and Database Management | [`week5_modern_data_systems.zip`](https://github.com/mahmoudparsian/MSIS-2402/releases/download/weekly-zips/week5_modern_data_systems.zip) |
 
-## ⬇️ Labs — One ZIP per Session
+### ⬇️ Labs — One ZIP per Session
 
 A session's lab ZIP exists **from the moment that session's labs are
 released** (in class, at the start of the lab block). Until then its link
@@ -40,7 +67,7 @@ Session *N*'s labs are in `LABS/weekW/sessionNN/` (two sessions per week):
 Session 1 = `week1/session01`, Session 2 = `week1/session02`,
 Session 3 = `week2/session03`, … Session 10 = `week5/session10`.
 
-## 🗂️ What Is Inside a ZIP File
+### 🗂️ What Is Inside a ZIP File
 
 Each ZIP file holds **one folder**, laid out exactly like the course
 repository, so every notebook finds its data. For example:
@@ -62,7 +89,7 @@ session01-labs.zip
 Keep the folders exactly as they come out of the ZIP — don't move a
 notebook out of its folder, or it can't find its data (`datasets/` or `data/`).
 
-## 🍎 On a MacBook
+### 🍎 On a MacBook
 
 Example: Session 1's lab.
 
@@ -87,7 +114,7 @@ notebook — for Session 1:
 Each week's `README.md` (inside the ZIP) lists the folder and command for
 every notebook.
 
-## 🪟 On Windows
+### 🪟 On Windows
 
 Example: Session 1's lab.
 
@@ -120,7 +147,7 @@ Example: Session 1's lab.
 If `marimo` is "not recognized", see the installation guide in
 [`software_installation/`](../software_installation/README.md).
 
-## 🔄 Getting Updates
+### 🔄 Getting Updates
 
 The ZIP files are **rebuilt automatically** about one minute after the
 course files change. The link always gives the newest version.
@@ -135,22 +162,36 @@ When the files were last updated: the
 [Releases page](https://github.com/mahmoudparsian/MSIS-2402/releases/tag/weekly-zips),
 line **"Last updated"**.
 
-## 🖥️ Optional: Stay Up to Date with GitHub Desktop
+## 3. GitHub Desktop — Optional
 
-The ZIP files above are all you need. If you would rather get every update
+The ZIP files of route 2 are all you need. If you would rather get every update
 with one click, you can use the free
 [GitHub Desktop](https://desktop.github.com/) app (Mac and Windows).
 This is **optional**.
 
-**Do I need a GitHub account?** No. The course repository is public, so you
-can download it without signing in. A free account doesn't hurt, but the
-course never asks for one.
+**You need a free GitHub account.** GitHub Desktop asks you to sign in.
+You won't upload anything: the account is only used to download the course.
+
+**Once: create your GitHub account (about 5 minutes)**
+
+1. Go to [github.com/signup](https://github.com/signup).
+2. Enter your email (your SCU email or a personal one), a password, and a
+   **username** (it is public, so a professional one, e.g. `jsmith-dev`).
+3. Solve the short puzzle, then type the **code GitHub emails you**.
+4. If GitHub asks about a plan, choose **Free**. You can skip the
+   personalization questions.
+5. If GitHub ever asks you to set up **two-factor authentication**, follow
+   its steps (an authenticator app on your phone, or a passkey).
+
+Already have a GitHub account? Use it.
 
 **Once: download the course**
 
 1. Install GitHub Desktop and open it.
-2. On the welcome screen, **skip** signing in. If it asks for a name and
-   email for Git, any values are fine (you won't upload anything).
+2. Click **Sign in to GitHub.com**. Your browser opens: sign in with your
+   GitHub account and click **Authorize**, then go back to GitHub Desktop.
+   If it asks you to **configure Git** (name and email), keep the values
+   it suggests and click **Finish**.
 3. **File → Clone repository… → URL** tab, paste
    `https://github.com/mahmoudparsian/MSIS-2402`, choose a folder (for
    example `Documents/GitHub`), and click **Clone**.
