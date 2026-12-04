@@ -135,6 +135,59 @@ When the files were last updated: the
 [Releases page](https://github.com/mahmoudparsian/MSIS-2402/releases/tag/weekly-zips),
 line **"Last updated"**.
 
+## 🖥️ Optional: Stay Up to Date with GitHub Desktop
+
+The ZIP files above are all you need. If you would rather get every update
+with one click, you can use the free
+[GitHub Desktop](https://desktop.github.com/) app (Mac and Windows).
+This is **optional**.
+
+**Do I need a GitHub account?** No. The course repository is public, so you
+can download it without signing in. A free account doesn't hurt, but the
+course never asks for one.
+
+**Once: download the course**
+
+1. Install GitHub Desktop and open it.
+2. On the welcome screen, **skip** signing in. If it asks for a name and
+   email for Git, any values are fine (you won't upload anything).
+3. **File → Clone repository… → URL** tab, paste
+   `https://github.com/mahmoudparsian/MSIS-2402`, choose a folder (for
+   example `Documents/GitHub`), and click **Clone**.
+
+**Every time: get the newest files (a "pull")**
+
+All in GitHub Desktop, no command line needed:
+
+1. Open GitHub Desktop. At the top left, **Current repository** should
+   say `MSIS-2402` (if not, click it and choose `MSIS-2402`).
+2. Click **Fetch origin** (top bar). GitHub Desktop checks for new files.
+3. If the button now says **Pull origin** (with a number, e.g. "↓ 3"),
+   click it. Your folder now has the newest files.
+   If the button stays **Fetch origin**, you already have them.
+
+Do this before each class and before you start a lab. To see the files,
+click **Repository → Show in Finder** (Mac) or **Show in Explorer**
+(Windows).
+
+**Three rules, so updates always work**
+
+1. ⚠️ **Never work inside the cloned folder.** `marimo edit` saves your
+   changes into the notebook file itself, and a changed file can block the
+   next pull. Before you work on a lab or notebook, **copy its whole session
+   folder** (with its `data/` folder) somewhere else, for example
+   `Documents/MSIS-2402-my-work/`, and work there. Week notebooks read
+   the shared `datasets/` folder, so don't copy them: to follow along, open
+   them with `marimo run` (it never changes the file); to try your own
+   changes, use that week's ZIP.
+2. **If a pull complains about "changes"** (or the **Changes** tab lists
+   files), you edited something in the cloned folder. Save a copy of
+   anything you want to keep, then choose **Branch → Discard all
+   changes…** and pull again. Deleting the folder and cloning again also
+   works.
+3. **You still submit on Camino**, as the lab instructions say, never
+   through GitHub.
+
 ## ❓ Common Questions
 
 **What are "Source code (zip)" and "Source code (tar.gz)" on the
