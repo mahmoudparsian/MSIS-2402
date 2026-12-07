@@ -27,14 +27,14 @@ working laptop with you every session.
 Attendance is mandatory, and the in-class start is part of every lab (see
 [`ASSIGNMENTS_and_GRADING.md`](ASSIGNMENTS_and_GRADING.md) §4). If you arrive
 without a charged, working laptop, you cannot start that day's lab in class —
-and missing the session's lab means a zero (`0`) on it, worth 70 points.
+and missing the session's labs means a zero (`0`) on both, worth 70 points.
 
 A dead battery, a forgotten charger, or incorrectly installed software is
 **not** an excused reason to miss a lab.
 
-**The one built-in cushion:** the lowest lab score is replaced by the average
-of your other nine (see [`ASSIGNMENTS_and_GRADING.md`](ASSIGNMENTS_and_GRADING.md)
-§5, Course Policy #1). It exists to absorb an ordinary, undocumented bad day —
+**The one built-in cushion:** your lowest single lab score is replaced by the
+average of your other 19 (see [`ASSIGNMENTS_and_GRADING.md`](ASSIGNMENTS_and_GRADING.md)
+§5, Course Policy #1). It exists to soften an ordinary, undocumented bad day —
 not as a reason to skip preparing. If you have a documented emergency,
 illness, or university-approved absence, contact the instructor in advance or
 within 48 hours to arrange an alternative (see the *Exception* note in

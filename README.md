@@ -104,17 +104,17 @@ The five weeks follow the department's
 
 | Component | Points |
 |---|---:|
-| **Labs** — two per session, 10 × 70 points (Lab A 40 + Lab B 30) | 700 |
+| **Labs** — two per session, 20 labs × 35 points (Lab A 35 + Lab B 35) | 700 |
 | **Final Exam** — 2 hours, closed book, lock-down browser, separate exam slot after Session 10 | 300 |
 | **Total** | **1,000** |
 
-- Each session has a **Lab A** (core, 40 points, 6 tasks — done and
+- Each session has a **Lab A** (core, 35 points, 6 tasks — done and
   submitted **in class**) and a **Lab B** (a step more challenging,
-  30 points, 6 tasks — due **11:59 pm Pacific Time** the day after class).
+  35 points, 6 tasks — due **11:59 pm Pacific Time** the day after class).
 - Labs are published in [`LABS/`](LABS/) at the start of each lab block;
   Lab A solutions are added after class, Lab B solutions after its late
   window closes.
-- The lowest lab score is replaced by the average of the other nine.
+- Your lowest lab score (one lab, out of 35) is replaced by the average of the other 19.
 
 How to submit (Camino, file names), the Lab B late penalty (−3 points per started
 24 hours), attendance, letter grades, and the Final Exam format are

@@ -22,13 +22,13 @@ Every class session has two graded labs. Each lab has **6 tasks**.
 | **What it is** | The core lab — practice what you just saw in the lecture and demo | A step more challenging — use the session's SQL on new questions |
 | **When you do it** | **In class**, in the last ~40 minutes | **After class** |
 | **Deadline** | **Before class ends** | **11:59 pm Pacific Time, the day after class** |
-| **Points** | **40** — Tasks 1–4: 7 points each; Tasks 5–6: 6 points each | **30** — 5 points per task |
+| **Points** | **35** — Task 1: 5 points; Tasks 2–6: 6 points each | **35** — Task 1: 5 points; Tasks 2–6: 6 points each |
 | **Submit on Camino** | assignment **Session N Lab A** | assignment **Session N Lab B** |
 | **Late?** | Not possible — the assignment closes when class ends | −3 points for each started 24 hours; more than 72 hours late = 0 |
 
-Each session is worth **70 points** (A + B). There are 10 sessions, so labs
-total **700 points**. Your lowest session score is replaced by the average of
-your other nine.
+Each lab is worth **35 points**, so each session is worth **70** (A + B). There
+are 20 labs, so labs total **700 points**. Your lowest single lab score is
+replaced by the average of your other 19.
 
 ## What a session looks like
 
@@ -87,8 +87,8 @@ your other nine.
 Lab A happens in class, so **attendance matters**. If you miss a session, both
 of that session's labs (A and B, 70 points) score 0 — unless you have a
 documented emergency or an approved absence. In that case, contact me before
-the session, or within 48 hours after it. The "lowest lab replaced" rule is
-there for one ordinary missed session.
+the session, or within 48 hours after it. The "lowest lab replaced" rule
+replaces only one lab (35 points), so a missed session still costs the other.
 
 ## Questions?
 

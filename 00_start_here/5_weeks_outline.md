@@ -434,8 +434,8 @@ SQL becomes a **data analysis tool**, not just a query language.
 | Last ~40 minutes | **Lab A** in class — submit to Camino **"Session N Lab A"** before class ends |
 | By **11:59 pm Pacific Time the day after class** | Submit **Lab B** to Camino **"Session N Lab B"** |
 
-Every session has a **Lab A** (core, 40 points, 6 tasks, done in class) and a
-**Lab B** (a step more challenging, 30 points, 6 tasks; −3 points per started
+Every session has a **Lab A** (core, 35 points, 6 tasks, done in class) and a
+**Lab B** (a step more challenging, 35 points, 6 tasks; −3 points per started
 24 hours late) — published in the course repository's `LABS/` folder during class.
 
 ---
@@ -444,11 +444,11 @@ Every session has a **Lab A** (core, 40 points, 6 tasks, done in class) and a
 
 | Component | Points |
 |---|---:|
-| 🧪 10 Labs — one per session, 70 points each (a 40 + b 30) | 700 |
+| * 20 Labs for 5 weeks <br> * 4 Labs per week <br> * Each lab = 35 points <br> * `20 * 35 = 700`| 700 |
 | ✏️ Final Exam — 2 hours, closed book and notes, lock-down browser, after Session 10 | 300 |
 | **Total** | **1,000** |
 
-Your lowest lab score is replaced by the average of the other nine.
+Your lowest lab score is replaced by the average of the other 19.
 Details: `course_information/ASSIGNMENTS_and_GRADING.md`
 
 ---

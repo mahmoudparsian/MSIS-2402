@@ -1,6 +1,6 @@
 # Labs
 
-[← Course home](../README.md) · **Labs — 10 sessions × 70 points (Lab A 40 + Lab B 30)**
+[← Course home](../README.md) · **Labs — 20 labs × 35 points (Lab A 35 + Lab B 35 per session)**
 
 Every class session has a hands-on lab. Labs are where you practice the
 session's SQL on real business questions, and they make up **700 of the
@@ -29,8 +29,8 @@ course's 1,000 points**.
 
 | Lab | What it is | Points | Submit |
 |---|---|---:|---|
-| **A** | The core lab — practice of what was just demonstrated | 40 (Tasks 1–4: 7 each; Tasks 5–6: 6 each) | **In class**, before class ends — no late submission |
-| **B** | A step more challenging | 30 (5 per task) | By **11:59 pm Pacific Time** the day after class |
+| **A** | The core lab — practice of what was just demonstrated | 35 (Task 1: 5; Tasks 2–6: 6 each) | **In class**, before class ends — no late submission |
+| **B** | A step more challenging | 35 (Task 1: 5; Tasks 2–6: 6 each) | By **11:59 pm Pacific Time** the day after class |
 
 Each task is graded on its own. Students with OAE-approved extra time on
 timed tests get that extra time for Lab A —
@@ -111,8 +111,8 @@ released.
 
 | Policy | In short |
 |---|---|
-| **Points** | 10 sessions × 70 points = 700 (Lab A 40 + Lab B 30) |
-| **Lowest lab** | Replaced by the average of your other nine |
+| **Points** | 20 labs × 35 points = 700 (Lab A 35 + Lab B 35 per session) |
+| **Lowest lab** | Your lowest single lab is replaced by the average of your other 19 |
 | **Late work** | Lab A: none — it is submitted in class. Lab B: −3 points for each started 24 hours after the deadline (11:59 pm Pacific Time the day after class; by your last upload); more than 72 hours late scores 0 for Lab B |
 | **Absence** | A missed session's labs (A and B) score zero — the in-class lab is part of the session. Documented emergencies and approved absences: contact the instructor |
 | **Your own work** | Discussing SQL concepts is fine; sharing queries or notebooks is not |

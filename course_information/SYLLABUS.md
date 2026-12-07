@@ -142,7 +142,7 @@ Why each tool is used: [`REQUIRED_SOFTWARE.md`](REQUIRED_SOFTWARE.md).
 
 | Component | Details | Points |
 |---|---|---:|
-| **Labs** | 10 sessions × 70 points: **Lab A** 40 + **Lab B** 30 | 700 |
+| **Labs** | 20 labs × 35 points (per session: **Lab A** 35 + **Lab B** 35) | 700 |
 | **Final Exam** | 2 hours · closed books, notes, software, Internet, and phone · LockDown Browser · separate exam slot after Session 10 | 300 |
 | | **Total** | **1,000** |
 
@@ -152,14 +152,14 @@ Every session has two graded labs of **6 tasks** each:
 
 | Lab | What it is | Points | When it is due |
 |---|---|---:|---|
-| **A** | Core practice of what was just taught and demonstrated | **40** (Tasks 1–4: 7 each; Tasks 5–6: 6 each) | **In class** — submit before class ends; the Camino assignment closes when class ends |
-| **B** | A step more challenging — the session's SQL on new questions | **30** (5 per task) | **11:59 pm Pacific Time the day after class** (Wednesday for a Tuesday session, Friday for a Thursday session) |
+| **A** | Core practice of what was just taught and demonstrated | **35** (Task 1: 5; Tasks 2–6: 6 each) | **In class** — submit before class ends; the Camino assignment closes when class ends |
+| **B** | A step more challenging — the session's SQL on new questions | **35** (Task 1: 5; Tasks 2–6: 6 each) | **11:59 pm Pacific Time the day after class** (Wednesday for a Tuesday session, Friday for a Thursday session) |
 
 - Each task is graded on its own: full points, partial points for logic that
   is partly right, or 0. Clear SQL logic and problem-solving approach count
   more than minor formatting or syntax issues.
-- **Lowest lab replaced:** the lowest session lab score (out of 70) is
-  replaced by the average of the other nine, so labs still total 700 points.
+- **Lowest lab replaced:** your lowest single lab score (out of 35) is
+  replaced by the average of the other 19, so labs still total 700 points.
 - Labs are published in the repository's [`LABS/`](../LABS/README.md) folder
   at the start of each lab block. Lab A solutions are added after the Lab A
   time is over; Lab B solutions after Lab B's 72-hour late window closes.
@@ -205,7 +205,7 @@ Total points out of 1,000, rounded to the nearest whole point first
 | **File names** | `lastname_firstname_` + the lab's released file name without `_student`, all lower case, no spaces (e.g. `lopez_maria_session01_lab_a_marimo.py`). Each lab's header lists its exact files |
 | **Re-uploading** | Allowed until the deadline; the **last** upload counts, and its time is the submission time |
 | **Lab A late** | Not accepted — Lab A is done and submitted in class |
-| **Lab B late** | −3 points (10% of 30) for each started 24-hour period after the deadline, counted from the last upload: up to 24 h late −3, 24–48 h −6, 48–72 h −9, more than 72 h late: 0 for Lab B. The penalty never takes Lab B below 0 |
+| **Lab B late** | −3 points for each started 24-hour period after the deadline, counted from the last upload: up to 24 h late −3, 24–48 h −6, 48–72 h −9, more than 72 h late: 0 for Lab B. The penalty never takes Lab B below 0 |
 | **Extensions** | Must be arranged with the instructor **before** the deadline |
 
 Full rules and examples: [`ASSIGNMENTS_and_GRADING.md`](ASSIGNMENTS_and_GRADING.md) §2–3, §5.
@@ -217,7 +217,7 @@ Full rules and examples: [`ASSIGNMENTS_and_GRADING.md`](ASSIGNMENTS_and_GRADING.
 **Attendance is mandatory.** Lab A is done during the session in which it is
 assigned; a student who is absent receives 0 on that session's labs (A and B,
 70 points), and a missed lab cannot be made up. The "lowest lab replaced"
-policy is meant to absorb an ordinary, undocumented absence.
+policy replaces one of those two labs (35 points).
 
 **Exception:** a student with a documented emergency, illness, or
 university-approved absence (disability accommodation, religious observance,

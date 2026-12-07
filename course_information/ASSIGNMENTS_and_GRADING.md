@@ -22,7 +22,7 @@
 
 | Component | Details | Points |
 |---|---|---:|
-| 🧪 **Labs** | Two labs per class session · 10 sessions × 70 points (Lab **A** 40 + Lab **B** 30) | 700 |
+| 🧪 **Labs** | Two labs per class session · 20 labs × 35 points (Lab **A** 35 + Lab **B** 35) | 700 |
 | ✏️ **Final Exam** | Separate scheduled exam slot after Session 10 · 2 hours · closed books, notes, software, Internet, and phone · lock-down browser required | 300 |
 | | **Total** | **1,000** |
 
@@ -51,10 +51,10 @@ Every session has **two graded labs, 6 tasks each**:
 
 | Lab | What it is | Points | Where and when |
 |---|---|---:|---|
-| **A** | The core lab — practice of what was just taught and demonstrated | **40** (Tasks 1–4: 7 points each; Tasks 5–6: 6 points each) | **In class.** Submit before class ends |
-| **B** | A step more challenging — apply the session's SQL to new questions | **30** (5 points per task) | **After class.** Submit by **11:59 pm Pacific Time** the day after class |
+| **A** | The core lab — practice of what was just taught and demonstrated | **35** (Task 1: 5 points; Tasks 2–6: 6 points each) | **In class.** Submit before class ends |
+| **B** | A step more challenging — apply the session's SQL to new questions | **35** (Task 1: 5 points; Tasks 2–6: 6 points each) | **After class.** Submit by **11:59 pm Pacific Time** the day after class |
 
-The session's lab score is **A + B**, out of **70**. Each **task** is graded
+Each lab is graded out of **35**, so a session is worth **70** (A + B). Each **task** is graded
 on its own: full points, partial points for logic that is partly right, or 0.
 See Course Policy #4 for what is graded.
 
@@ -126,15 +126,17 @@ instructor support, is part of the session.
 > university-approved absence (disability accommodation, religious
 > observance, etc.) may arrange an alternative with the instructor before
 > the session or within 48 hours after it. The "lowest lab replaced" policy (Course Policy #1) is
-> intended to absorb ordinary, undocumented absences — it is not a substitute
+> intended to soften ordinary, undocumented absences — it is not a substitute
 > for accommodation.
 
 ---
 
 ## 5. Course Policies
 
-1. **Lowest lab replaced.** The lowest lab score is replaced by the average of
-   your other nine lab scores, so labs still total 700 points.
+1. **Lowest lab replaced.** Your lowest single lab score (out of 35) is replaced
+   by the average of your other 19 lab scores, so labs still total 700 points.
+   It replaces **one** lab: a missed session (Lab A and Lab B both 0) still
+   costs you the other lab.
 
 2. **Final Exam.** The Final Exam is **2 hours**, proctored in person in a
    separately scheduled exam slot, and **closed books, closed notes, closed
@@ -168,7 +170,7 @@ instructor support, is part of the session.
 
 6. **Late policy (labs).** **Lab A** cannot be submitted late — it is done
    and submitted in class (see [Section 2](#2-labs--how-each-session-works)
-   for extended time). A late **Lab B** loses **3 points** (10% of 30) for **each started
+   for extended time). A late **Lab B** loses **3 points** for **each started
    24-hour period** after the deadline (11:59 pm Pacific Time the day after class), counted from your
    last Lab B upload:
 
@@ -180,7 +182,7 @@ instructor support, is part of the session.
    | 48–72 hours late | −9 |
    | more than 72 hours late | not graded: 0 for Lab B |
 
-   The penalty comes off Lab B's 30 points (never below 0). An extension must
+   The penalty comes off Lab B's 35 points (never below 0). An extension must
    be arranged with the instructor **before** the deadline.
 
 ---
