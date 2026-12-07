@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Render every Marimo notebook in LABS/ and the week folders as a read-only
+# Render every Marimo notebook in 00_start_here/, LABS/ and the week folders as a read-only
 # HTML page (text, SQL and results), for the "👁️ View" links in the READMEs.
 # Plain .py scripts in the week folders get a syntax-colored code page.
 #
@@ -26,7 +26,7 @@ if [ -d "$diab" ] && [ ! -f "$diab/diabetic_hospitals.duckdb" ]; then
 fi
 
 ok=0; failed=0
-for nb in $(grep -rl --include='*.py' 'marimo.App' LABS week[0-9]_* 2>/dev/null | sort); do
+for nb in $(grep -rl --include='*.py' 'marimo.App' 00_start_here LABS week[0-9]_* 2>/dev/null | sort); do
   dir="$(dirname "$nb")"; base="$(basename "$nb" .py)"
   mkdir -p "$dest/$dir"
   had_m=0; [ -d "$dir/__marimo__" ] && had_m=1

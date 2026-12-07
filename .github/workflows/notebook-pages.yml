@@ -1,4 +1,4 @@
-# Publish a read-only HTML page for every Marimo notebook in LABS/ and the week
+# Publish a read-only HTML page for every Marimo notebook in 00_start_here/, LABS/ and the week
 # folders, and a code page for each plain .py script in the week folders, on
 # GitHub Pages, for the "👁️ View" links in the READMEs:
 #   https://mahmoudparsian.github.io/MSIS-2402/LABS/week1/session01/session01_lab_a_student_marimo.html
@@ -10,6 +10,7 @@ on:
   push:
     branches: [main]
     paths:
+      - "00_start_here/**"
       - "week1_*/**"
       - "week2_*/**"
       - "week3_*/**"

@@ -189,7 +189,7 @@ FROM 'data/weather.csv';
 **instead of** those `INSERT`s (on an empty table) — doing both gives every row
 twice. The path is relative to this deck's folder (`session02_aggregation_kpis/`).
 (DuckDB also offers `read_csv_auto()` — see
-[`00_start_here/duckdb_101_slides.md`](../../00_start_here/duckdb_101_slides.md).)
+[`00_start_here/notebook_03_duckdb_101.py`](../../00_start_here/notebook_03_duckdb_101.py).)
 
 ---
 
