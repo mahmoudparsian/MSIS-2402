@@ -359,19 +359,89 @@ Can you use a `SELECT` alias (like `revenue`) in another clause?
 
 ---
 
-# Slide 26 — 📊 KPI Thinking
+# Slide 26 — 📊 What Is a KPI?
 
-Key metrics:
+**KPI = Key Performance Indicator**
 
-* Revenue (`SUM`)
-* Volume (`COUNT`)
-* Average value (`AVG`)
+A **number** that tells managers how well the business is doing on a goal
+that matters to them.
+
+A good KPI is:
+
+* **Key** — tied to a business goal (not "every number we can compute")
+* **Measurable** — one clear formula, computed the same way every time
+* **Comparable** — over time, across markets, against a target
+
+👉 In SQL, most KPIs are just **aggregates**: `SUM`, `COUNT`, `AVG` (+ `GROUP BY`)
+
+---
+
+<style scoped>section { font-size: 24px; } table { font-size: 20px; }</style>
+
+# Slide 27 — 📊 KPI Examples
+
+| KPI | Business question | Formula (SQL) |
+|---|---|---|
+| Total revenue | "How much did we sell?" | `SUM(sales_amount)` |
+| Number of orders | "How busy are we?" | `COUNT(*)` |
+| Units sold | "How many items left the warehouse?" | `SUM(quantity)` |
+| Average order value (AOV) | "How much is a typical order worth?" | `SUM(sales_amount) / COUNT(*)` |
+| Number of markets | "In how many countries do we sell?" | `COUNT(DISTINCT country)` |
+
+Other common KPIs (need more tables, Week 2+): revenue per customer,
+repeat-customer rate, revenue growth vs. last month.
+
+---
+
+<style scoped>section { font-size: 24px; } pre { font-size: 20px; } table { font-size: 20px; }</style>
+
+# Slide 28 — Company KPIs in One Query
+
+```sql
+SELECT SUM(sales_amount)                      AS total_revenue,
+       COUNT(*)                               AS num_orders,
+       SUM(quantity)                          AS units_sold,
+       ROUND(SUM(sales_amount) / COUNT(*), 2) AS avg_order_value
+FROM sales;
+```
+
+| total_revenue | num_orders | units_sold | avg_order_value |
+|---:|---:|---:|---:|
+| 364,221 | 200 | 628 | 1,821.11 |
+
+👉 One row = the company's "scorecard"
+
+---
+
+<style scoped>section { font-size: 22px; } pre { font-size: 18px; } table { font-size: 18px; }</style>
+
+# Slide 29 — KPIs by Country
+
+```sql
+SELECT country,
+       SUM(sales_amount)                      AS revenue,
+       COUNT(*)                               AS num_orders,
+       ROUND(SUM(sales_amount) / COUNT(*), 2) AS avg_order_value
+FROM sales
+GROUP BY country
+ORDER BY revenue DESC;
+```
+
+| country | revenue | num_orders | avg_order_value |
+|---|---:|---:|---:|
+| Germany | 98,630 | 58 | 1,700.52 |
+| UK | 95,928 | 51 | 1,880.94 |
+| Canada | 93,016 | 51 | 1,823.84 |
+| USA | 76,647 | 40 | 1,916.18 |
+
+👉 USA has the **lowest** revenue but the **highest** average order value:
+one KPI alone can mislead — look at several together.
 
 ---
 
 <style scoped>section { font-size: 21px; } pre, pre code, table { font-size: 16px; }</style>
 
-# Slide 27 — Insight Example
+# Slide 30 — Insight Example
 
 * High revenue ≠ high volume
 * A few expensive products can outsell many cheap ones
@@ -397,7 +467,7 @@ ORDER BY revenue DESC;
 
 ---
 
-# Slide 28 — 📈 Visualization (Concept)
+# Slide 31 — 📈 Visualization (Concept)
 
 Bar chart:
 
@@ -408,7 +478,7 @@ Bar chart:
 
 ---
 
-# Slide 29 — 🧪 In-Class Exercise
+# Slide 32 — 🧪 In-Class Exercise
 
 Write queries for:
 
@@ -419,7 +489,7 @@ Write queries for:
 
 ---
 
-# Slide 30 — 💬 Discussion
+# Slide 33 — 💬 Discussion
 
 Ask:
 
@@ -429,7 +499,7 @@ Ask:
 
 ---
 
-# Slide 31 — 🔥 Advanced Thinking
+# Slide 34 — 🔥 Advanced Thinking
 
 Compare:
 
@@ -443,23 +513,23 @@ vs.
 
 ---
 
-# Slide 32 — What Did We Learn?
+# Slide 35 — What Did We Learn?
 
 * `COUNT`, `SUM`, `AVG` — `COUNT(*)` vs `COUNT(col)` vs `COUNT(DISTINCT col)`
 * `GROUP BY`
 * `WHERE` vs `HAVING`
 * The order SQL runs a query in
-* KPI thinking
+* KPIs: definition, examples, computing them with SQL
 
 ---
 
-# Slide 33 — 🎯 Most Important Idea
+# Slide 36 — 🎯 Most Important Idea
 
 SQL transforms raw rows into business metrics.
 
 ---
 
-# Slide 34 — 🚀 Next Week
+# Slide 37 — 🚀 Next Week
 
 👉 JOINs (combining datasets)
 
@@ -467,6 +537,6 @@ SQL transforms raw rows into business metrics.
 
 ---
 
-# Slide 35 — 🙌 End of Week 1
+# Slide 38 — 🙌 End of Week 1
 
 Questions?
