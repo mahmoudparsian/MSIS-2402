@@ -36,6 +36,9 @@ open at once.
 | [`05_duckdb_flight_delays_EDA.py`](05_duckdb_flight_delays_EDA.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/data_stories/US_Flight_Delays_2025/05_duckdb_flight_delays_EDA.html) | Exploratory analysis with date and airline filters (`SUMMARIZE`, `UNPIVOT`, binning) | review |
 | [`06_duckdb_flight_delays_using_claude.py`](06_duckdb_flight_delays_using_claude.py) · [👁️ View](https://mahmoudparsian.github.io/MSIS-2402/data_stories/US_Flight_Delays_2025/06_duckdb_flight_delays_using_claude.html) | Claude writes SQL from an English question; the notebook checks it against a reference query | AI + SQL |
 
+*Want the big picture first? Open notebook 05's [👁️ View page](https://mahmoudparsian.github.io/MSIS-2402/data_stories/US_Flight_Delays_2025/05_duckdb_flight_delays_EDA.html)
+for a tour of the data, then work through 01–04; come back to 05 at the end, when you can read every query in it.*
+
 All charts come from [`plot_helpers.py`](plot_helpers.py) (matplotlib), so the notebook cells show only SQL,
 the result table and one chart call.
 
