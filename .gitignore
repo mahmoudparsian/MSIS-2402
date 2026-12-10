@@ -1,10 +1,17 @@
 .env*
+# ...except the templates: they hold only placeholder values, never a real key
+!.env.example
 CLAUDE.md*
 .DS_Store
 
 # Built DuckDB databases — regenerate with each data story's build notebook
 *.duckdb
 *.duckdb.wal
+
+# US Flight Delays 2025: raw data is 1.4 GB (files over GitHub's 100 MB limit);
+# students download it from the link in data_source/README.md
+data_stories/US_Flight_Delays_2025/data/
+data_stories/US_Flight_Delays_2025/data_as_zip/
 
 # Local tool settings — don't rely on a personal global gitignore for these
 .claude/

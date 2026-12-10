@@ -2,6 +2,7 @@
 # Render every Marimo notebook in 00_start_here/, LABS/ and the week folders as a read-only
 # HTML page (text, SQL and results), for the "👁️ View" links in the READMEs.
 # Plain .py scripts in the week folders get a syntax-colored code page.
+# Data stories with a view_pages/ folder (data not in the repository) are copied, not run.
 #
 #   bash .github/scripts/build_notebook_pages.sh [OUT_DIR]      (default: _site)
 #
@@ -41,6 +42,18 @@ for nb in $(grep -rl --include='*.py' 'marimo.App' 00_start_here LABS week[0-9]_
   [ $had_p = 0 ] && rm -rf "$dir/__pycache__"
 done
 rm -f "$dest/.log"
+
+# Data stories whose data is not in the repository can't be run here: their pages are
+# rendered locally and committed in a view_pages/ folder (e.g. by
+# data_stories/US_Flight_Delays_2025/build_view_pages.sh). Copy them next to the notebook:
+#   data_stories/X/view_pages/nb.html  ->  OUT_DIR/data_stories/X/nb.html
+for page in data_stories/*/view_pages/*.html; do
+  [ -f "$page" ] || continue
+  story="$(dirname "$(dirname "$page")")"
+  mkdir -p "$dest/$story"
+  cp "$page" "$dest/$story/"
+  echo "copied  $page"
+done
 
 # Plain Python scripts in the week folders (not notebooks): a read-only code
 # page with syntax colors and line numbers (Pygments).

@@ -1,5 +1,6 @@
 # Publish a read-only HTML page for every Marimo notebook in 00_start_here/, LABS/ and the week
-# folders, and a code page for each plain .py script in the week folders, on
+# folders, the pre-rendered data-story pages (data_stories/*/view_pages/), and a code page
+# for each plain .py script in the week folders, on
 # GitHub Pages, for the "👁️ View" links in the READMEs:
 #   https://mahmoudparsian.github.io/MSIS-2402/LABS/week1/session01/session01_lab_a_student_marimo.html
 #   https://mahmoudparsian.github.io/MSIS-2402/   (index of all pages)
@@ -18,6 +19,7 @@ on:
       - "week5_*/**"
       - "LABS/**"
       - "datasets/oltp_database/**"
+      - "data_stories/*/view_pages/**"
       - ".github/scripts/build_notebook_pages.sh"
       - ".github/workflows/notebook-pages.yml"
   workflow_dispatch:   # adds a "Run workflow" button on the Actions tab
