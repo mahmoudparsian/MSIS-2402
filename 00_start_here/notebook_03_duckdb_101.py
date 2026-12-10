@@ -92,7 +92,7 @@ def _(mo):
     | Feature                 | DuckDB       | MySQL / PostgreSQL |
     |--------------------------|--------------|---------------------|
     | Server required          | ❌ No        | ✔ Yes               |
-    | Installation complexity  | Very easy (`pip install duckdb`) | Medium (server install + config) |
+    | Installation complexity  | Very easy (`pip install "duckdb>=2.0"`) | Medium (server install + config) |
     | Analytics (OLAP) performance | Excellent | Good |
     | Transactional (OLTP) performance | Not the design target | Excellent |
     | Runs embedded inside Python | ✔ Yes | ❌ No — connects to an external server process |
@@ -594,7 +594,7 @@ def _(mo):
 
     - lightweight
     - fast
-    - easy to install (`pip install duckdb`, no server)
+    - easy to install (`pip install "duckdb>=2.0"`, no server)
     - ideal for analytics on CSV/Parquet data
 
     Typical workflow:

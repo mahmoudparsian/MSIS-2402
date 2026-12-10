@@ -135,7 +135,7 @@ Today: connections and rules. Week 5: concurrency, privileges, performance.
 |---|---|---|
 | Runs as | a library inside your program | a separate server process |
 | Users at once | one writing process | many connections (151 by default; configurable) |
-| Setup | `pip install duckdb` | install + start a server |
+| Setup | `pip install "duckdb>=2.0"` | install + start a server |
 | Login / privileges | none | users, passwords, `GRANT` |
 | Built for | **analytics** (scan millions of rows) | **transactions** (many small reads/writes) |
 | Typical use | notebooks, data science | websites, business applications |
