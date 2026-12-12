@@ -21,7 +21,7 @@ misbehaves — missing values, duplicates, broken keys, and type surprises.
 
 ## Stories at a Glance
 
-Eight stories. Five belong to a single week; three span several.
+Nine stories. Five belong to a single week; four span several.
 
 | Data story | Rows | Tables | Week | Role |
 |---|---:|:---:|---|---|
@@ -33,6 +33,7 @@ Eight stories. Five belong to a single week; three span several.
 | [`taxi_210K_trips/`](taxi_210K_trips/) | 210K | 1 | **3 · Part 1** | **Primary** — time-series |
 | [`shopify_sales_60k_records/`](shopify_sales_60k_records/) | 60K | 2 | **3 · Part 1** | Alternative — adds profit and a quarantine table |
 | [`citi_bike_one_million/`](citi_bike_one_million/) | 10,889 rides (in a 1.0M-line file) | 1 | **3 · Part 1 → Part 2** | Alternative — starts with a data-quality trap, and adds maps |
+| [`US_Flight_Delays_2025/`](US_Flight_Delays_2025/) | 7.0M flights | 1 | **3 · Part 1 → Part 2** | Alternative — a full year of real US flights; download + build first, or read the 👁️ View pages |
 
 Every story folder has its own `README.md` with the full details.
 
@@ -80,6 +81,7 @@ SQL-analysis weeks, so no data story is mapped to them.
 - **`taxi_210K_trips/`** — real timestamps, rush-hour patterns, messy operational records.
 - `shopify_sales_60k_records/` — adds profit, returns, and a bad-row quarantine table.
 - `citi_bike_one_million/` — a 1M-line file that is 99% empty lines (finding them is the first lesson), and a third notebook of maps.
+- `US_Flight_Delays_2025/` notebooks 01–02 — 7 million real flights: the same `GROUP BY`, `FILTER`, `CASE` and `HAVING` at a scale where only the database can do the work.
 
 **Week 3, Part 2 — Advanced SQL & CTEs**
 
@@ -87,6 +89,7 @@ SQL-analysis weeks, so no data story is mapped to them.
 - `citi_bike_one_million/` Part 4 — "Ranking Queries with CTEs".
 - `books_users_ratings/` Part 3 — `QUALIFY`, `NTILE`, self-joins, window frames.
 - `coffee_shop_149K_records/` Part D — window functions, if you used it in Week 1.
+- `US_Flight_Delays_2025/` notebook 03 — 10 queries, each with a CTE and a window function (`RANK`, `ROW_NUMBER` + `QUALIFY`, `LAG`, `NTILE`, moving average, running total).
 
 ---
 
@@ -112,6 +115,7 @@ stories need a build step first:
 | `shopify_sales_60k_records/` | Run `01_data_setup_marimo.py` first |
 | `citi_bike_one_million/` | Run `notebook1_build_database_marimo.py` first |
 | `nova_retail/` | Build the database once (command below) |
+| `US_Flight_Delays_2025/` | Download the data (about 7M rows, not in the repository) and run `create_duckdb_database_from_csv_files.sh` — see [its README](US_Flight_Delays_2025/README.md#build-the-database-once). Without it, read the 👁️ View pages |
 | `books_users_ratings/` | Copy the three CSVs from [`datasets/books_dataset/`](../datasets/books_dataset/) into its `data/` folder (`./build_books_db.sh --clean` does this for you), then build — see [its README](books_users_ratings/README.md#5-quick-start) |
 
 **Building `nova_retail`** — from inside `data_stories/nova_retail`, on any
@@ -145,7 +149,10 @@ run just before their analysis partner.
 | `shopify_sales_60k_records/` — `02_queries_marimo.py` | **3 · Part 1** |
 | `citi_bike_one_million/` — `notebook2_analyze_data_marimo.py` | **3 · Part 1** |
 | `citi_bike_one_million/` — `notebook3_maps_marimo.py` | **3 · Part 1** |
+| `US_Flight_Delays_2025/` — `01_duckdb_basic_queries.py`, `02_duckdb_intermediate_queries.py` | **3 · Part 1** |
 | `nova_retail/` — `notebook_3_advanced_marimo.py` | **3 · Part 2** |
+| `US_Flight_Delays_2025/` — `03_duckdb_cte_ranking_queries.py` (04 = the same queries with sliders) | **3 · Part 2** |
+| `US_Flight_Delays_2025/` — `05_duckdb_flight_delays_EDA.py` (review), `06_duckdb_flight_delays_using_claude.py` (optional, needs an API key) | **3 · Part 2** |
 
 ---
 
@@ -175,7 +182,9 @@ run just before their analysis partner.
 | `taxi_210K_trips` | 1 | 210K | 30 | Time-based, window ×7, ranking + CTEs | 3 · Part 1 |
 | `shopify_sales_60k_records` | 2 | 60K | 30 | `GROUP BY` ×21, window ×5, explicit ranking section | 3 · Part 1 |
 | `citi_bike_one_million` | 1 | 10,889 | 30 | window ×9, CTE ×8, ranking section, maps | 3 · Part 1 |
+| `US_Flight_Delays_2025` notebooks 01–02 | 1 | 7.0M | 20 | `GROUP BY` ×16, `FILTER`, `CASE`, `HAVING` | 3 · Part 1 |
 | `nova_retail` notebook 3 | 4 | 20K orders | 15 | **CTE ×13, window ×12**, advanced tier | 3 · Part 2 |
+| `US_Flight_Delays_2025` notebook 03 | 1 | 7.0M | 10 | **CTE ×10, window ×10**, `QUALIFY` ×4 | 3 · Part 2 |
 
 **Questions** = the numbered questions in the notebook. **Technique counts** (e.g. `JOIN` ×12) = how many of
 the notebook's queries use that technique, counted by scanning its SQL (2026-11-06).
@@ -205,6 +214,9 @@ the notebook's queries use that technique, counted by scanning its SQL (2026-11-
   self-joins, window frames) is Week 3, Part 2 material.
 - **`citi_bike_one_million`** ends with "Ranking Queries with CTEs", which also
   serves Week 3, Part 2 as a second example.
+- **`US_Flight_Delays_2025`** is tiered simple (01) / intermediate (02) / CTEs and
+  ranking (03). It is single-table, so it is not a Week 2 option; its value is scale —
+  one year of real flights (7,001,619 rows).
 
 ---
 
