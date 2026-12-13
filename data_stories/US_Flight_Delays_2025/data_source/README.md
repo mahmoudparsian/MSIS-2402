@@ -2,7 +2,7 @@
 
 US Flight Delays data for 2025 can be downloaded from the follwing link:
 
-`https://mapreduce4hackers.com/us_flight_delays_2025/flight_delays_2025.zip`
+`https://mapreduce4hackers.com/data/us_flight_delays_2025/flight_delays_2025.zip`
 
 # ZIP Content
 The zip file has 12 csv files:
